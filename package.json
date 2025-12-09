@@ -1,0 +1,17 @@
+{
+  "name": "deploy-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "city-count": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
